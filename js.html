@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log("Hello good Morning")
+
+function divide(a, b) {
+  if (b == 0) {
+    throw new Error("Division by zero is not allowed!");
+  }
+  return a / b;
+}
+
+try {
+  let result = divide(10, 0);
+  console.log("Result:", result);
+} catch (error) {
+  
+} finally {
+  console.log("Execution completed (success or error).");
+}
+
+
+localStorage.setItem("username", "Alice");
+
+
+let user = localStorage.getItem("username");
+console.log(user); 
+
+
+// localStorage.removeItem("username");
+
+
+// localStorage.clear();
+
+
+
+// function hi(a,b)
+// {
+//     console.log(a+b)
+//     return
+// }
+// hi(1,2)
+
+
+
+// export default function sum(a,b)
+// {
+//     return a+b
+// }
+// sum(2,3)
+
+// import good from './modules1.js'
+// console.log(good)
+
+
+// export function hel(){
+
+// }
+
+// export function bye(){
+
+// }
+    </script>
+
+    <script src="modules.js" type="module"></script>
+
+    <script>
+        function validateAge(age) {
+  if (age < 0) {
+    throw new RangeError("Age cannot be negative!");
+  }
+  if (age > 120) {
+    throw new RangeError("Age seems unrealistic!");
+  }
+  return "Valid age: " + age;
+}
+
+try {
+  console.log(validateAge(-5));
+} catch (error) {
+  if (error instanceof RangeError) {
+    console.error("Range Error:", error.message);
+  } else {
+    console.error("Unexpected Error:", error.message);
+  }
+} finally {
+  console.log("Validation attempt finished.");
+}
+
+    </script>
+    <script src="webstorage.js"></script>
+</body>
+</html>
